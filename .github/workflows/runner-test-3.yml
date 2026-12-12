@@ -1,0 +1,13 @@
+name: Runner test 3
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  hold-runner:
+    runs-on: fleetyard
+    timeout-minutes: 10
+    steps:
+      - name: Hold runner for five minutes
+        run: sleep 300
